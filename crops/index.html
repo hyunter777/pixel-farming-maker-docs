@@ -1,0 +1,2547 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="English manual for Pixel Farming RPG Maker, a cozy farming game kit with a no-code Studio for Unity 6.">
+      
+      
+      
+        <link rel="canonical" href="https://hyunter777.github.io/pixel-farming-maker-docs/crops/">
+      
+      
+        <link rel="prev" href="../studio/">
+      
+      
+        <link rel="next" href="../studio-fertilisers/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Crops - Pixel Farming RPG Maker</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/styles.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#crops" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Pixel Farming RPG Maker" class="md-header__button md-logo" aria-label="Pixel Farming RPG Maker" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Pixel Farming RPG Maker
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Crops
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/hyunter777/pixel-farming-maker-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Pixel Farming RPG Maker" class="md-nav__button md-logo" aria-label="Pixel Farming RPG Maker" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Pixel Farming RPG Maker
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/hyunter777/pixel-farming-maker-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start here
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Start here
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quick-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Playing the sample
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Playing the sample
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../farm-life/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Farm life
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maps-and-portals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maps and portals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weather-and-calendar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weather and calendar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../farming-depth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Farming in depth
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../crafting-and-machines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crafting and machines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cooking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cooking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animals-and-buildings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animals and buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../the-mine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The mine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../villagers-and-dialogue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Villagers and dialogue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../community-goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community goals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../festivals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Festivals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Farming Studio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Farming Studio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Farming Studio window
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crops
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-crops-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Crops page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#every-crop-field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Every crop field
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#growing-days" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Growing days
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-seed-and-the-produce-item" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The seed and the produce item
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-new-crop-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The New Crop wizard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-sample-crops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The sample crops
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crop-problems-the-validator-reports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crop problems the validator reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-fertilisers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fertilisers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../items/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Items
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-recipes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shops
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../npcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NPCs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-dialogue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dialogue and heart events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-quests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quests and town goals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-festivals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Festivals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-maps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-world/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trees, debris and objects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-animals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animals and buildings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-outdoors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fish, forage and mine floors
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../studio-sounds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sounds
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../play-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Play Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Making it yours
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Making it yours
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../art/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art and sprites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../save-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../saves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save slots and play time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scripting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scripting and the API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Help
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ and troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support and licenses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-crops-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Crops page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#every-crop-field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Every crop field
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#growing-days" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Growing days
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-seed-and-the-produce-item" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The seed and the produce item
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-new-crop-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The New Crop wizard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-sample-crops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The sample crops
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crop-problems-the-validator-reports" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Crop problems the validator reports
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="crops">Crops<a class="headerlink" href="#crops" title="Permanent link">&para;</a></h1>
+<p>A crop is one asset that describes a plant, its seed and its produce. You edit the plant; the kit builds the two items
+from it.</p>
+<h2 id="the-crops-page">The Crops page<a class="headerlink" href="#the-crops-page" title="Permanent link">&para;</a></h2>
+<p><strong>Window ▸ Pixel Farming ▸ Farming Studio</strong>, then <strong>Crops</strong> under <strong>CONTENT</strong>. The list shows every crop with its id,
+its total growing days and its produce price, for example <code>carrot · 4d · 30g</code>.</p>
+<p>Selecting a crop shows the <strong>Growth Stages Preview</strong>, the <strong>Crop Definition</strong> fields and the <strong>Seasons</strong> chips. The
+<strong>▶ Play Test this crop</strong> button appears on the crop page; it starts a Play Test holding that crop's seeds.</p>
+<p><img alt="The New Crop wizard" src="../assets/images/crop-wizard.png" /></p>
+<h2 id="every-crop-field">Every crop field<a class="headerlink" href="#every-crop-field" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Id</strong></td>
+<td>The content id, lowercase snake_case. The seed item is <code>seed_</code> + Id and the produce item is Id.</td>
+</tr>
+<tr>
+<td><strong>Display Name</strong></td>
+<td>The name shown in the dialogue, the shop and the item names.</td>
+</tr>
+<tr>
+<td><strong>Growth</strong></td>
+<td>Three day counts: <strong>Seed → Sprout</strong>, <strong>Sprout → Growing</strong> and <strong>Growing → Ripe</strong>, each measured in watered nights. The header sums them: <strong>Ripe after 4 watered days</strong>.</td>
+</tr>
+<tr>
+<td><strong>Harvest Yield</strong></td>
+<td>How many produce items one harvest gives. At least 1 for a harvestable crop.</td>
+</tr>
+<tr>
+<td><strong>Seed Buy Price</strong></td>
+<td>What a shop charges for one seed by default, and the base of the seed's own sell price (half of it).</td>
+</tr>
+<tr>
+<td><strong>Produce Sell Price</strong></td>
+<td>Gold the shipping bin pays for one produce item.</td>
+</tr>
+<tr>
+<td><strong>Stage Sprites</strong></td>
+<td>Four sprites, one per growth stage: seed, sprout, growing, ripe.</td>
+</tr>
+<tr>
+<td><strong>Seed Icon</strong></td>
+<td>The 16 px icon for the seed item. Empty falls back to stage 0.</td>
+</tr>
+<tr>
+<td><strong>Produce Icon</strong></td>
+<td>The 16 px icon for the produce item. Empty falls back to stage 3.</td>
+</tr>
+<tr>
+<td><strong>Seasons chips</strong></td>
+<td><strong>Spring</strong>, <strong>Summer</strong>, <strong>Autumn</strong>, <strong>Winter</strong>. No chip means the crop grows in every season; the row says <strong>Grows in every season</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>The Seasons card also warns: <strong>Out-of-season crops can't be planted and wither when the season changes.</strong></p>
+<p>A crop has four growth stages and three growing steps, by design. The last step is the one that makes it ripe, so the
+three numbers always describe the whole life of the plant.</p>
+<h2 id="growing-days">Growing days<a class="headerlink" href="#growing-days" title="Permanent link">&para;</a></h2>
+<p><img alt="The four growth stages of a crop" src="../assets/images/art-crop-stages.png" /></p>
+<p>Each number is a count of nights the crop must spend on <strong>watered</strong> soil to reach the next stage. A zero-length step is
+not allowed: the validator asks for at least one day per step.</p>
+<p>The steps are added up, so <code>1 1 2</code> is four watered nights from planting to ripe. A day without watering does nothing at
+all; the count only moves when the soil was watered that day.</p>
+<p>Ripe means the last stage. Only then does the Sickle take produce from it.</p>
+<h2 id="the-seed-and-the-produce-item">The seed and the produce item<a class="headerlink" href="#the-seed-and-the-produce-item" title="Permanent link">&para;</a></h2>
+<p>The kit builds both items from the crop, so you never author them by hand:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Seed</th>
+<th>Produce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Id</td>
+<td><code>seed_</code> + crop id, for example <code>seed_carrot</code></td>
+<td>the crop id, for example <code>carrot</code></td>
+</tr>
+<tr>
+<td>Display name</td>
+<td>the crop's display name + <strong>Seeds</strong></td>
+<td>the crop's display name</td>
+</tr>
+<tr>
+<td>Kind</td>
+<td>Seed</td>
+<td>Produce</td>
+</tr>
+<tr>
+<td>Buy price</td>
+<td><strong>Seed Buy Price</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>Sell price</td>
+<td>half of <strong>Seed Buy Price</strong>, rounded down</td>
+<td><strong>Produce Sell Price</strong></td>
+</tr>
+<tr>
+<td>Stack</td>
+<td>99</td>
+<td>99</td>
+</tr>
+</tbody>
+</table>
+<p>Because a seed's sell price is half its buy price, buying seeds and shipping them back is a loss. The produce is what
+earns.</p>
+<p>Editing the crop changes both items. Do not edit those items on the Items page; change the crop instead.</p>
+<h2 id="the-new-crop-wizard">The New Crop wizard<a class="headerlink" href="#the-new-crop-wizard" title="Permanent link">&para;</a></h2>
+<p><strong>+  New Crop…</strong> in the top bar opens the <strong>New Crop</strong> window. It creates the crop and registers it in the database.
+The window opens with <strong>New Crop</strong> and the line <strong>Create a crop with its seed and produce items, ready for Play
+Test.</strong></p>
+<ol>
+<li><strong>Identity</strong>. Type a <strong>Display Name</strong>; the <strong>Id (snake_case)</strong> fills in from it (<code>Sunflower</code> becomes <code>sunflower</code>,
+   or the next free id when that one is taken). You can type your own id. Until you type a name the line under the id
+   reads <strong>Enter a name to fill in the IDs.</strong>; after that it previews what will be created:
+   <strong>Asset: Content/Crops/sunflower.asset  ·  Seed: seed_sunflower  ·  Produce: sunflower</strong>.</li>
+<li><strong>Growth &amp; Economy</strong>. Set <strong>Seed → Sprout (days)</strong>, <strong>Sprout → Growing (days)</strong> and <strong>Growing → Ripe (days)</strong>. The
+   line under them reads <strong>Total watered nights to harvest: 3</strong>. Then set <strong>Seed Buy Price</strong> (10), <strong>Produce Sell
+   Price</strong> (25) and <strong>Harvest Yield</strong> (1).</li>
+<li><strong>Art</strong>. Choose the <strong>Sprite Source</strong>:</li>
+<li><strong>SpriteSheet</strong> takes a <strong>4-Frame Sheet</strong> texture, or <strong>Browse PNG…</strong> for a file outside the project. It is
+     imported at <strong>32 PPU, Point, Uncompressed, FullRect, Multiple</strong> and sliced into four square frames with a
+     bottom-center pivot; external PNGs are copied into <code>Content/Crops/Art/</code> first.</li>
+<li><strong>FourSprites</strong> shows four slots: <strong>Stage 0 (Seed)</strong>, <strong>Stage 1 (Sprout)</strong>, <strong>Stage 2 (Growing)</strong> and
+     <strong>Stage 3 (Ripe)</strong>.</li>
+<li><strong>Seed Icon (optional)</strong> and <strong>Produce Icon (optional)</strong> override the fallback icons.</li>
+<li><strong>Starting Inventory</strong>. <strong>Add 5 seeds to Start Items</strong> adds the new seeds to the rules, so a new game starts with
+   them.</li>
+<li>Click <strong>▶ Create &amp; Play Test</strong> to create and start a Play Test at once, <strong>Create</strong> to only create, or <strong>Cancel</strong>.</li>
+</ol>
+<p>The wizard refuses a duplicate id (<strong>A crop with id 'carrot' already exists.</strong>) and asks for a sheet when the
+SpriteSheet mode has none. You can still create a crop without art and assign the sprites later.</p>
+<p><strong>New Crop</strong> also creates the crop's machine goods. For every machine recipe whose output uses <code>{in}</code> and whose input
+category matches the crop's category, it adds the missing item to the database: <code>juice_&lt;id&gt;</code> and <code>pickles_&lt;id&gt;</code> for a
+vegetable (the wizard's default category), <code>jam_&lt;id&gt;</code> and <code>juice_&lt;id&gt;</code> for a fruit. The database stays valid and
+<strong>▶ Play Test</strong> works straight away. See <a href="../studio-recipes/">Recipes</a> for <code>{in}</code>.</p>
+<h2 id="the-sample-crops">The sample crops<a class="headerlink" href="#the-sample-crops" title="Permanent link">&para;</a></h2>
+<p>The sample database has 30 crops. <strong>Watered days</strong> is the sum of the three growth steps. <strong>Regrows</strong> is the number of
+watered days a regrowing crop takes to ripen again after a harvest; <strong>—</strong> means the crop is gone once picked. <strong>Seed</strong> is
+the seed buy price and <strong>Produce</strong> the produce sell price, in gold; <strong>× 2</strong> or <strong>× 3</strong> is the harvest yield when one
+harvest gives more than one.</p>
+<table>
+<thead>
+<tr>
+<th>Crop</th>
+<th>Id</th>
+<th>Watered days</th>
+<th>Regrows</th>
+<th>Seasons</th>
+<th>Category</th>
+<th>Seed</th>
+<th>Produce</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radish</td>
+<td><code>radish</code></td>
+<td>3</td>
+<td>—</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>12</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Turnip</td>
+<td><code>turnip</code></td>
+<td>3</td>
+<td>—</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>10</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Carrot</td>
+<td><code>carrot</code></td>
+<td>4</td>
+<td>—</td>
+<td>Spring, Autumn</td>
+<td>Vegetable</td>
+<td>15</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Garlic</td>
+<td><code>garlic</code></td>
+<td>4</td>
+<td>—</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>20</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Lettuce</td>
+<td><code>lettuce</code></td>
+<td>4</td>
+<td>—</td>
+<td>Spring, Autumn</td>
+<td>Vegetable</td>
+<td>18</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Pea</td>
+<td><code>pea</code></td>
+<td>6</td>
+<td>every 3 days</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>30</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Potato</td>
+<td><code>potato</code></td>
+<td>6</td>
+<td>—</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>25</td>
+<td>60</td>
+</tr>
+<tr>
+<td>Strawberry</td>
+<td><code>strawberry</code></td>
+<td>7</td>
+<td>every 4 days</td>
+<td>Spring</td>
+<td>Fruit</td>
+<td>40</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Cabbage</td>
+<td><code>cabbage</code></td>
+<td>8</td>
+<td>—</td>
+<td>Spring</td>
+<td>Vegetable</td>
+<td>35</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Zucchini</td>
+<td><code>zucchini</code></td>
+<td>5</td>
+<td>—</td>
+<td>Summer</td>
+<td>Vegetable</td>
+<td>30</td>
+<td>55</td>
+</tr>
+<tr>
+<td>Chili Pepper</td>
+<td><code>chili</code></td>
+<td>6</td>
+<td>every 3 days</td>
+<td>Summer</td>
+<td>Vegetable</td>
+<td>40</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Sunflower</td>
+<td><code>sunflower</code></td>
+<td>8</td>
+<td>—</td>
+<td>Summer, Autumn</td>
+<td>Flower</td>
+<td>40</td>
+<td>85</td>
+</tr>
+<tr>
+<td>Tomato</td>
+<td><code>tomato</code></td>
+<td>8</td>
+<td>every 4 days</td>
+<td>Summer</td>
+<td>Vegetable</td>
+<td>50</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Blueberry</td>
+<td><code>blueberry</code></td>
+<td>10</td>
+<td>every 4 days</td>
+<td>Summer</td>
+<td>Fruit</td>
+<td>80</td>
+<td>22 × 3</td>
+</tr>
+<tr>
+<td>Corn</td>
+<td><code>corn</code></td>
+<td>11</td>
+<td>every 4 days</td>
+<td>Summer, Autumn</td>
+<td>Vegetable</td>
+<td>60</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Melon</td>
+<td><code>melon</code></td>
+<td>12</td>
+<td>—</td>
+<td>Summer</td>
+<td>Fruit</td>
+<td>80</td>
+<td>250</td>
+</tr>
+<tr>
+<td>Beet</td>
+<td><code>beet</code></td>
+<td>3</td>
+<td>—</td>
+<td>Autumn</td>
+<td>Vegetable</td>
+<td>22</td>
+<td>37</td>
+</tr>
+<tr>
+<td>Eggplant</td>
+<td><code>eggplant</code></td>
+<td>6</td>
+<td>every 4 days</td>
+<td>Autumn</td>
+<td>Vegetable</td>
+<td>30</td>
+<td>69</td>
+</tr>
+<tr>
+<td>Broccoli</td>
+<td><code>broccoli</code></td>
+<td>7</td>
+<td>—</td>
+<td>Autumn</td>
+<td>Vegetable</td>
+<td>35</td>
+<td>75</td>
+</tr>
+<tr>
+<td>Pumpkin</td>
+<td><code>pumpkin</code></td>
+<td>7</td>
+<td>—</td>
+<td>Autumn</td>
+<td>Vegetable</td>
+<td>40</td>
+<td>136</td>
+</tr>
+<tr>
+<td>Cranberry</td>
+<td><code>cranberry</code></td>
+<td>8</td>
+<td>every 4 days</td>
+<td>Autumn</td>
+<td>Fruit</td>
+<td>90</td>
+<td>40 × 2</td>
+</tr>
+<tr>
+<td>Yam</td>
+<td><code>yam</code></td>
+<td>8</td>
+<td>—</td>
+<td>Autumn</td>
+<td>Vegetable</td>
+<td>45</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Grape</td>
+<td><code>grape</code></td>
+<td>9</td>
+<td>every 3 days</td>
+<td>Autumn</td>
+<td>Fruit</td>
+<td>60</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Parsnip</td>
+<td><code>parsnip</code></td>
+<td>4</td>
+<td>—</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>18</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Spinach</td>
+<td><code>spinach</code></td>
+<td>4</td>
+<td>—</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>15</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Kale</td>
+<td><code>kale</code></td>
+<td>5</td>
+<td>—</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>25</td>
+<td>55</td>
+</tr>
+<tr>
+<td>Onion</td>
+<td><code>onion</code></td>
+<td>6</td>
+<td>—</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>22</td>
+<td>50</td>
+</tr>
+<tr>
+<td>Snow Pea</td>
+<td><code>snow_pea</code></td>
+<td>6</td>
+<td>every 3 days</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>30</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Leek</td>
+<td><code>leek</code></td>
+<td>7</td>
+<td>—</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>35</td>
+<td>80</td>
+</tr>
+<tr>
+<td>Brussels Sprout</td>
+<td><code>brussels_sprout</code></td>
+<td>8</td>
+<td>every 4 days</td>
+<td>Winter</td>
+<td>Vegetable</td>
+<td>55</td>
+<td>30</td>
+</tr>
+</tbody>
+</table>
+<p>Seeds are sold by <strong>Mira's Seeds</strong>; see <a href="../shops/">Shops</a>.</p>
+<h2 id="crop-problems-the-validator-reports">Crop problems the validator reports<a class="headerlink" href="#crop-problems-the-validator-reports" title="Permanent link">&para;</a></h2>
+<ul>
+<li>an empty, duplicated or mismatched id;</li>
+<li>a <strong>StageDays</strong> list that is not exactly three entries, or an entry below 1;</li>
+<li>a seed or produce item that is missing from the database;</li>
+<li>a seasonal crop that shares no season with <strong>Active Seasons</strong>, reported as <code>never grows in the active seasons</code>.</li>
+</ul>
+<p>Fixing the crop is enough: the seed and produce items follow it. The Problems panel names the crop in every message.</p>
+<p>Crops can also be created with <strong>Assets ▸ Create ▸ Pixel Farming ▸ Crop</strong>, which makes an empty crop asset you can drop
+into the database yourself. The wizard does the same work with the items and the id already filled in.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../studio/" class="md-footer__link md-footer__link--prev" aria-label="Previous: The Farming Studio window">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                The Farming Studio window
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../studio-fertilisers/" class="md-footer__link md-footer__link--next" aria-label="Next: Fertilisers">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Fertilisers
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026 FlyCat
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.flycat.co.kr" target="_blank" rel="noopener" title="FlyCat" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/hyunter777/pixel-farming-maker-docs/discussions/categories/q-a" target="_blank" rel="noopener" title="Q&amp;A" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+    
+  </body>
+</html>

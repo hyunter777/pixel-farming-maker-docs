@@ -1122,13 +1122,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-sample-shop" class="md-nav__link">
+  <a href="#the-sample-shops" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The sample shop
+        The sample shops
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="The sample shops">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rows-a-town-goal-unlocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rows a town goal unlocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1891,13 +1908,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-sample-shop" class="md-nav__link">
+  <a href="#the-sample-shops" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The sample shop
+        The sample shops
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="The sample shops">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rows-a-town-goal-unlocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rows a town goal unlocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2010,31 +2044,105 @@ all-or-nothing: the checks run first, and a failed buy changes neither your gold
 — <strong>NOT ENOUGH GOLD.</strong>, <strong>YOUR BAG IS FULL.</strong>, <strong>NOT FOR SALE TODAY.</strong> or <strong>THE SHOP IS CLOSED.</strong>.</p>
 <p>Outside opening hours the greeting is followed by a toast with the hours instead: <strong>Closed. Open 09:00–17:00.</strong></p>
 <p>A shopkeeper's prompt is <strong>[E] Shop</strong>; a villager without a shop shows <strong>[E] Talk</strong>. See <a href="../farm-life/">Farm life</a>.</p>
-<h2 id="the-sample-shop">The sample shop<a class="headerlink" href="#the-sample-shop" title="Permanent link">&para;</a></h2>
-<p><strong>Mira's Seeds</strong> (<code>general</code>) is run by <strong>Mira</strong> and opens 09:00 to 17:00. It sells eight seed rows, each with no price
-of its own, so every seed costs its <strong>Seed Buy Price</strong>:</p>
+<h2 id="the-sample-shops">The sample shops<a class="headerlink" href="#the-sample-shops" title="Permanent link">&para;</a></h2>
+<p>The sample village has seven shops. Six have a keeper; the Sun Market stall opens only on its festival day.</p>
 <table>
 <thead>
 <tr>
-<th>Seeds</th>
-<th>Sold in</th>
+<th>Shop</th>
+<th>Keeper</th>
+<th>Hours</th>
+<th>What it sells</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Turnip, Radish, Strawberry</td>
-<td>Spring</td>
+<td><strong>Mira's Seeds</strong> (<code>general</code>)</td>
+<td>Mira</td>
+<td>09:00–17:00</td>
+<td>Seeds for every season, four fruit saplings, fertiliser, a chest, 16 crafting and machine recipes (fences, paths, sprinklers, the preserves jar, juicer, seed maker and press), milk, eggs, wood and stone</td>
 </tr>
 <tr>
-<td>Carrot, Lettuce</td>
-<td>Spring and Autumn</td>
+<td><strong>Tom's Tools</strong> (<code>tool_shop</code>)</td>
+<td>Tom</td>
+<td>09:00–17:00</td>
+<td>A basic axe and pickaxe, copper, iron and gold tools, two backpack upgrades, chests and decor, coal and ore</td>
 </tr>
 <tr>
-<td>Beet, Eggplant, Pumpkin</td>
-<td>Autumn</td>
+<td><strong>Lena's Kitchen</strong> (<code>kitchen</code>)</td>
+<td>Lena</td>
+<td>10:00–20:00</td>
+<td>Six ready meals and 14 cooking recipes</td>
+</tr>
+<tr>
+<td><strong>Bram's Carpentry</strong> (<code>carpenter</code>)</td>
+<td>Bram</td>
+<td>09:00–17:00</td>
+<td>Wood, stone and eight buildings: coops, barns, the silo and the cottage extension</td>
+</tr>
+<tr>
+<td><strong>Hazel's Ranch</strong> (<code>ranch</code>)</td>
+<td>Hazel</td>
+<td>09:00–16:00</td>
+<td>Seven animals, hay, grass starter, the milk pail, shears, and the loom and oil press recipes</td>
+</tr>
+<tr>
+<td><strong>Wren's Tackle</strong> (<code>fishing</code>)</td>
+<td>Wren</td>
+<td>09:00–17:00</td>
+<td>Four fishing rods and bait</td>
+</tr>
+<tr>
+<td><strong>Sun Market</strong> (<code>sun_market</code>)</td>
+<td>—</td>
+<td>09:00–17:00</td>
+<td>The sun parasol, the shell lamp, and melon and sunflower seeds</td>
 </tr>
 </tbody>
 </table>
+<p>Rows that cost 0 in the shop use the item's own <strong>Buy Price</strong>. Seed rows carry their seasons, so the counter changes
+with the calendar.</p>
+<h3 id="rows-a-town-goal-unlocks">Rows a town goal unlocks<a class="headerlink" href="#rows-a-town-goal-unlocks" title="Permanent link">&para;</a></h3>
+<p>Some rows carry a flag and stay off the counter until that goal is done. See <a href="../community-goals/">Community goals</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Shop</th>
+<th>Rows it unlocks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spring Larder (<code>spring_larder</code>)</td>
+<td>Mira's Seeds</td>
+<td>Carrot, lettuce and pea seeds</td>
+</tr>
+<tr>
+<td>Fisher's Pantry (<code>fishers_pantry</code>)</td>
+<td>Wren's Tackle</td>
+<td>Iron Fishing Rod, 2,500g</td>
+</tr>
+<tr>
+<td>Ranch Basket (<code>ranch_basket</code>)</td>
+<td>Hazel's Ranch</td>
+<td>Oil Press Recipe, 3,000g</td>
+</tr>
+<tr>
+<td>Mine Treasures (<code>mine_treasures</code>)</td>
+<td>Tom's Tools</td>
+<td>Gold hoe, watering can, sickle, axe and pickaxe, 6,000g each</td>
+</tr>
+<tr>
+<td>Artisan Fair (<code>artisan_fair</code>)</td>
+<td>Mira's Seeds</td>
+<td>Melon, grape and pumpkin seeds, the festival banner (400g) and bunting (300g)</td>
+</tr>
+</tbody>
+</table>
+<p>The flag is the row's <strong>Required Flag</strong> field. The Studio's Stock card does not show it: set it in the Inspector on
+the shop asset (<strong>Def &gt; Entries &gt; Required Flag</strong>), as <code>goal:</code> followed by the goal id. The Quests page lists each
+goal's unlocks, so you can check the link there.</p>
 <h2 id="shop-problems-the-validator-reports">Shop problems the validator reports<a class="headerlink" href="#shop-problems-the-validator-reports" title="Permanent link">&para;</a></h2>
 <ul>
 <li>a shop with an empty id;</li>

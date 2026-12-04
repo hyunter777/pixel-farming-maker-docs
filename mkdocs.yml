@@ -1,0 +1,108 @@
+site_name: Pixel Farming RPG Maker
+site_description: English manual for Pixel Farming RPG Maker, a cozy farming game kit with a no-code Studio for Unity 6.
+site_url: https://hyunter777.github.io/pixel-farming-maker-docs/
+repo_url: https://github.com/hyunter777/pixel-farming-maker-docs
+edit_uri: ''
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.flycat.co.kr
+      name: FlyCat
+    - icon: fontawesome/brands/github
+      link: https://github.com/hyunter777/pixel-farming-maker-docs/discussions/categories/q-a
+      name: Q&A
+copyright: Copyright © 2026 FlyCat
+docs_dir: docs/en
+site_dir: site
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+extra_css:
+  - assets/styles.css
+plugins:
+  - search:
+      lang: en
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+nav:
+  - Start here:
+      - Welcome: index.md
+      - Quick start: quick-start.md
+  - Playing the sample:
+      - Controls: controls.md
+      - Farm life: farm-life.md
+      - Maps and portals: maps-and-portals.md
+      - Weather and calendar: weather-and-calendar.md
+      - Farming in depth: farming-depth.md
+      - Crafting and machines: crafting-and-machines.md
+      - Cooking: cooking.md
+      - Animals and buildings: animals-and-buildings.md
+      - Fishing: fishing.md
+      - The mine: the-mine.md
+      - Villagers and dialogue: villagers-and-dialogue.md
+      - Quests: quests.md
+      - Community goals: community-goals.md
+      - Festivals: festivals.md
+  - Farming Studio:
+      - The Farming Studio window: studio.md
+      - Crops: crops.md
+      - Fertilisers: studio-fertilisers.md
+      - Items: items.md
+      - Recipes: studio-recipes.md
+      - Shops: shops.md
+      - NPCs: npcs.md
+      - Dialogue and heart events: studio-dialogue.md
+      - Quests and town goals: studio-quests.md
+      - Festivals: studio-festivals.md
+      - Maps: studio-maps.md
+      - Trees, debris and objects: studio-world.md
+      - Animals and buildings: studio-animals.md
+      - Fish, forage and mine floors: studio-outdoors.md
+      - Game rules: rules.md
+      - Sounds: studio-sounds.md
+      - Play Test: play-test.md
+  - Making it yours:
+      - Art and sprites: art.md
+      - Save data: save-data.md
+      - Save slots and play time: saves.md
+      - Settings: settings.md
+      - Scripting and the API: scripting.md
+  - Help:
+      - FAQ and troubleshooting: faq.md
+      - Changelog: changelog.md
+      - Support and licenses: support.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn

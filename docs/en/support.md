@@ -1,0 +1,55 @@
+# Support and licenses
+
+## Support
+
+- Documentation: [this manual](index.md)
+- Q&A: <https://github.com/hyunter777/pixel-farming-maker-docs/discussions/categories/q-a>
+- Bug reports: <https://github.com/hyunter777/pixel-farming-maker-docs/issues>
+- Publisher website: <https://www.flycat.co.kr>
+
+Ask usage questions in Q&A, and report reproducible defects through the bug report form in Issues. Q&A is for "how do
+I" and "is this possible"; Issues is for "this is broken and here is how to make it happen again". A question that turns
+out to be a bug can be moved to Issues with a link.
+
+For a reproducible issue, include the product version, the full Unity Editor version, the render pipeline, the
+operating system, the window or content involved (a crop id, a shop id, an NPC id or a save slot is ideal), the steps
+from a fresh project or save, the expected and actual behaviour and the relevant Console messages. A screenshot is
+useful.
+
+Public posts are visible to everyone: remove personal information, credentials and private project paths, and do not
+upload the purchased package, the product implementation, the art, the sound files or a complete customer project. For
+confidential reproduction details, use the contact details on the publisher website instead of a public post.
+
+This support policy does not promise a response time.
+
+## Product license
+
+Pixel Farming RPG Maker — Copyright (c) 2026 FlyCat. All rights reserved.
+
+Pixel Farming RPG Maker is distributed on the Unity Asset Store, so its use is governed by the
+[Standard Unity Asset Store EULA](https://unity.com/legal/as-terms). The crops, items, shops, villagers, rules and
+scenes you make with the kit may be used in the games you make.
+
+## Art and sound
+
+Pixel art and sound effects made for this kit are included, and are covered by the product license above.
+
+`Assets/PixelFarming/Licenses/LICENSES.md` adds that every sound effect in `Assets/PixelFarming/Audio/Sfx` was created by
+the publisher for this package, with no third-party recordings included.
+
+## Fonts and third-party components
+
+The kit bundles no font file. The dialogue box, the shop window, the HUD and the menus draw their text with a built-in
+5 × 7 pixel font that is part of the package. The kit uses Unity's own packages — the Input System, the Universal
+Render Pipeline, 2D Sprite and 2D Tilemap Extras — which are licensed by Unity together with the editor.
+
+`Assets/PixelFarming/Licenses/LICENSES.md` states the rest: everything in the package — code, pixel art, the pixel font,
+sound effects and sample content — is FlyCat's own work, sold under the Unity Asset Store EULA. It contains no
+third-party code, art, fonts or audio, so no other license applies. Where the art and the sound come from is recorded in
+`Assets/PixelFarming/Art/Environment/PROVENANCE.md` and `Assets/PixelFarming/Audio/PROVENANCE.md`.
+
+## Documentation
+
+Documentation and product screenshots: Copyright (c) 2026 FlyCat. See the repository
+[LICENSE](https://github.com/hyunter777/pixel-farming-maker-docs/blob/main/LICENSE) for the documentation license.
+This repository contains no product implementation, Unity project, art or sound files.

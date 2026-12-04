@@ -1,0 +1,37 @@
+# Changelog
+
+## 1.0.0
+
+First release.
+
+- **Farming Studio** window (**Window ▸ Pixel Farming ▸ Farming Studio**): 22 pages in six groups (**CONTENT**,
+  **VILLAGE**, **WORLD**, **RANCH**, **OUTDOORS**, **SYSTEM**), a searchable list per page, live validation with a
+  **Problems** panel and one-click **▶ Play Test**.
+- **New Crop** wizard: display name and automatic snake_case id, three growth steps with a running total, seed and
+  produce prices, harvest yield, a 4-frame sheet or four stage sprites, optional icons, and an option to start a new
+  farm with the new seeds.
+- **A sample world**: the farm with its cottage, a village with shops and boards, a beach, a forest and a ten-floor
+  mine, joined by portals and weather.
+- **30 crops and 6 fertilisers** over four seasons of a 28-day year, with growth by watered night, quality, regrowing
+  and four fruit trees.
+- **199 items, 42 objects and 44 recipes**: chests, sprinklers, scarecrows, fences, paths, lamps, seven machines and a
+  kitchen with eighteen dishes and buffs.
+- **7 animals and 8 buildings**: affection, produce, hay and silos, upgrades and construction days.
+- **Fishing, forage and a mine**: four rods, bait, 24 fish, twelve forage items, ten floors with ore, gems, a lift and
+  cave water.
+- **8 villagers** with birthdays, gift tastes, hearts, daily schedules and 94 dialogue trees; 24 heart events staged on
+  their maps.
+- **48 quests, 6 community goals and 4 festivals**: a quest board with a log, goals that unlock shops and change the
+  town, hunts, a contest and a market.
+- **7 shops** with opening hours, seasonal stock and goal-gated rows.
+- **Weather and calendar**: four seasons, rain, storm, wind and snow, dusk and night light.
+- **Three save slots** with a night save, a `.bak` copy of the previous save, farm names, play time and a load screen
+  that restores a damaged slot from its backup.
+- **Title and pause menus** with **CONTINUE**, **LOAD**, **NEW GAME**, **SETTINGS** and **QUIT**, and a pause menu with
+  **RESUME**, **SAVE**, **SETTINGS**, **CONTROLS** and **QUIT TO TITLE**.
+- **Settings** for audio, rebindable controls, display and text speed, kept between sessions.
+- **Play Test**: validation, asset save, automatic scene handling, its own save slot, near-field start, guaranteed core
+  tools, seeds for the chosen crop, **N** to sleep instantly and **Fast nights**.
+- Pixel art and sound effects included, at 32 pixels per unit, with a sound set you can duplicate and replace.
+- An art importer that keeps your own sprites on the same pixel contract, and a sound set you can duplicate.
+- Unity 6000.0 LTS, URP 2D and the Input System.

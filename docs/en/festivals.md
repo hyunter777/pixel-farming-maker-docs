@@ -45,7 +45,7 @@ not.
 
 ## A market
 
-The Sun Market has no scoring. Stalls sell seeds, decor and food for the day only, and the
+The Sun Market has no scoring. Stalls sell seeds and decor for the day only, and the
 whole village is there to talk to. The market's shop is separate from the village shops, so
 its stock can be anything you like.
 

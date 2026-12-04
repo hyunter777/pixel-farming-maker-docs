@@ -64,16 +64,38 @@ Outside opening hours the greeting is followed by a toast with the hours instead
 
 A shopkeeper's prompt is **[E] Shop**; a villager without a shop shows **[E] Talk**. See [Farm life](farm-life.md).
 
-## The sample shop
+## The sample shops
 
-**Mira's Seeds** (`general`) is run by **Mira** and opens 09:00 to 17:00. It sells eight seed rows, each with no price
-of its own, so every seed costs its **Seed Buy Price**:
+The sample village has seven shops. Six have a keeper; the Sun Market stall opens only on its festival day.
 
-| Seeds | Sold in |
-| --- | --- |
-| Turnip, Radish, Strawberry | Spring |
-| Carrot, Lettuce | Spring and Autumn |
-| Beet, Eggplant, Pumpkin | Autumn |
+| Shop | Keeper | Hours | What it sells |
+| --- | --- | --- | --- |
+| **Mira's Seeds** (`general`) | Mira | 09:00–17:00 | Seeds for every season, four fruit saplings, fertiliser, a chest, 16 crafting and machine recipes (fences, paths, sprinklers, the preserves jar, juicer, seed maker and press), milk, eggs, wood and stone |
+| **Tom's Tools** (`tool_shop`) | Tom | 09:00–17:00 | A basic axe and pickaxe, copper, iron and gold tools, two backpack upgrades, chests and decor, coal and ore |
+| **Lena's Kitchen** (`kitchen`) | Lena | 10:00–20:00 | Six ready meals and 14 cooking recipes |
+| **Bram's Carpentry** (`carpenter`) | Bram | 09:00–17:00 | Wood, stone and eight buildings: coops, barns, the silo and the cottage extension |
+| **Hazel's Ranch** (`ranch`) | Hazel | 09:00–16:00 | Seven animals, hay, grass starter, the milk pail, shears, and the loom and oil press recipes |
+| **Wren's Tackle** (`fishing`) | Wren | 09:00–17:00 | Four fishing rods and bait |
+| **Sun Market** (`sun_market`) | — | 09:00–17:00 | The sun parasol, the shell lamp, and melon and sunflower seeds |
+
+Rows that cost 0 in the shop use the item's own **Buy Price**. Seed rows carry their seasons, so the counter changes
+with the calendar.
+
+### Rows a town goal unlocks
+
+Some rows carry a flag and stay off the counter until that goal is done. See [Community goals](community-goals.md).
+
+| Goal | Shop | Rows it unlocks |
+| --- | --- | --- |
+| Spring Larder (`spring_larder`) | Mira's Seeds | Carrot, lettuce and pea seeds |
+| Fisher's Pantry (`fishers_pantry`) | Wren's Tackle | Iron Fishing Rod, 2,500g |
+| Ranch Basket (`ranch_basket`) | Hazel's Ranch | Oil Press Recipe, 3,000g |
+| Mine Treasures (`mine_treasures`) | Tom's Tools | Gold hoe, watering can, sickle, axe and pickaxe, 6,000g each |
+| Artisan Fair (`artisan_fair`) | Mira's Seeds | Melon, grape and pumpkin seeds, the festival banner (400g) and bunting (300g) |
+
+The flag is the row's **Required Flag** field. The Studio's Stock card does not show it: set it in the Inspector on
+the shop asset (**Def > Entries > Required Flag**), as `goal:` followed by the goal id. The Quests page lists each
+goal's unlocks, so you can check the link there.
 
 ## Shop problems the validator reports
 

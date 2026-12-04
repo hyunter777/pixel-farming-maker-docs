@@ -86,8 +86,9 @@ as **SHIPPED 5  +180G**. Items without a sell price, and tools, are refused with
 A villager who runs a shop greets you first, then the shop window opens, if the shop is open. Talking to them outside
 their hours gives **Closed. Open 09:00–17:00.** instead.
 
-The sample shop is **Mira's Seeds**, run by **Mira**. It is open from **9:00** to **17:00** and sells the seeds that
-suit the season, at each item's own buy price.
+Seeds come from **Mira's Seeds**, run by **Mira**, open from **9:00** to **17:00**. The counter shows the seeds that
+suit the season, and finished town goals add more rows. Six villagers run a shop; see [Shops](shops.md) for all of
+them.
 
 In the window: **W** / **S** moves the highlighted row, **A** / **D** changes the amount, **E** buys and
 **Escape** closes. Your gold is shown in the top-right of the panel, and the total of the current row is shown before

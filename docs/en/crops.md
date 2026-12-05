@@ -5,7 +5,7 @@ from it.
 
 ## The Crops page
 
-**Window ▸ Pixel Farming ▸ Farming Studio**, then **Crops** under **CONTENT**. The list shows every crop with its id,
+**Tools ▸ Pixel Farming ▸ Farming Studio**, then **Crops** under **CONTENT**. The list shows every crop with its id,
 its total growing days and its produce price, for example `carrot · 4d · 30g`.
 
 Selecting a crop shows the **Growth Stages Preview**, the **Crop Definition** fields and the **Seasons** chips. The

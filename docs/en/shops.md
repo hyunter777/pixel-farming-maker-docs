@@ -5,7 +5,7 @@ villager.
 
 ## The Shops page
 
-**Window ▸ Pixel Farming ▸ Farming Studio**, then **Shops** under **CONTENT**. A row shows the id, the number of stock
+**Tools ▸ Pixel Farming ▸ Farming Studio**, then **Shops** under **CONTENT**. A row shows the id, the number of stock
 rows and the hours, for example `general · 8 items · 09:00–17:00`.
 
 ![The Shops page of the Farming Studio](assets/images/studio-shops.png)

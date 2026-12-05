@@ -4,7 +4,7 @@ A villager is a portrait, eight walking sprites, a daily schedule and the lines 
 
 ## The NPCs page
 
-**Window ▸ Pixel Farming ▸ Farming Studio**, then **NPCs** under **CONTENT**. A row shows the id, a **shop** mark for a
+**Tools ▸ Pixel Farming ▸ Farming Studio**, then **NPCs** under **CONTENT**. A row shows the id, a **shop** mark for a
 shopkeeper, the number of stops and the number of lines, for example `lena · 4 stops · 6 lines`.
 
 The header shows the portrait, the display name, the id and a **shopkeeper** badge when the villager runs a shop.

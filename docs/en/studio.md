@@ -1,6 +1,6 @@
 # The Farming Studio window
 
-**Window ▸ Pixel Farming ▸ Farming Studio** opens the editor window titled **Farming Studio**. It reads one database
+**Tools ▸ Pixel Farming ▸ Farming Studio** opens the editor window titled **Farming Studio**. It reads one database
 asset — `Assets/PixelFarming/Content/FarmDatabase.asset` in the sample — and edits everything inside it.
 
 ![The Rules page of the Farming Studio](assets/images/studio-rules.png)

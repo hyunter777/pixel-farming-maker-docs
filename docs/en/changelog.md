@@ -4,7 +4,7 @@
 
 First release.
 
-- **Farming Studio** window (**Window ▸ Pixel Farming ▸ Farming Studio**): 22 pages in six groups (**CONTENT**,
+- **Farming Studio** window (**Tools ▸ Pixel Farming ▸ Farming Studio**): 22 pages in six groups (**CONTENT**,
   **VILLAGE**, **WORLD**, **RANCH**, **OUTDOORS**, **SYSTEM**), a searchable list per page, live validation with a
   **Problems** panel and one-click **▶ Play Test**.
 - **New Crop** wizard: display name and automatic snake_case id, three growth steps with a running total, seed and

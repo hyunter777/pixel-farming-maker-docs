@@ -20,7 +20,7 @@ project that writes in another script needs a font swap, because the built-in fo
 
 ## 3. Open Farming Studio
 
-Choose **Window ▸ Pixel Farming ▸ Farming Studio**. The window opens on the **Crops** page with the database
+Choose **Tools ▸ Pixel Farming ▸ Farming Studio**. The window opens on the **Crops** page with the database
 `Assets/PixelFarming/Content/FarmDatabase.asset` already selected.
 
 ![The Farming Studio on the Crops page](assets/images/studio-crops.png)

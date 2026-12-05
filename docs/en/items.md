@@ -5,7 +5,7 @@ here.
 
 ## The Items page
 
-**Window ▸ Pixel Farming ▸ Farming Studio**, then **Items** under **CONTENT**. Each row shows the item id and its kind,
+**Tools ▸ Pixel Farming ▸ Farming Studio**, then **Items** under **CONTENT**. Each row shows the item id and its kind,
 for example `hoe · Tool`.
 
 Selecting an item shows its header with the kind badge and the **Item Definition** card.

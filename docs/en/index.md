@@ -32,7 +32,7 @@ There is no scripting step to add a crop: you describe it in the Studio, press *
   income and passing out. See [Weather and calendar](weather-and-calendar.md) and [Game rules](rules.md).
 - **Three save slots with autosave**, play time, a title screen, a pause menu, settings and rebindable controls. See
   [Save slots and play time](saves.md) and [Settings](settings.md).
-- **Pixel art and sound effects made for this kit**, at 32 pixels per unit, in a sound set you can duplicate and
+- **Pixel art, music and sound effects included**, at 32 pixels per unit, in a sound set you can duplicate and
   replace. See [Art and sprites](art.md) and [The Sounds page](studio-sounds.md).
 - **A scriptable core** with a small, documented API and replaceable visuals. See
   [Scripting and the API](scripting.md).

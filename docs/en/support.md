@@ -32,10 +32,12 @@ scenes you make with the kit may be used in the games you make.
 
 ## Art and sound
 
-Pixel art and sound effects made for this kit are included, and are covered by the product license above.
+The pixel art, the ambience loops and 19 of the 69 sound effects were made for this kit and are covered by the product
+license above.
 
-`Assets/PixelFarming/Licenses/LICENSES.md` adds that every sound effect in `Assets/PixelFarming/Audio/Sfx` was created by
-the publisher for this package, with no third-party recordings included.
+The music and the other 50 sound effects are third-party audio released into the public domain. You can use them in
+commercial games, and no credit is required. The sources are listed in `Assets/PixelFarming/Third-Party Notices.txt`, and
+`Assets/PixelFarming/Audio/PROVENANCE.md` lists them file by file.
 
 ## Fonts and third-party components
 
@@ -43,10 +45,10 @@ The kit bundles no font file. The dialogue box, the shop window, the HUD and the
 5 × 7 pixel font that is part of the package. The kit uses Unity's own packages — the Input System, the Universal
 Render Pipeline, 2D Sprite and 2D Tilemap Extras — which are licensed by Unity together with the editor.
 
-`Assets/PixelFarming/Licenses/LICENSES.md` states the rest: everything in the package — code, pixel art, the pixel font,
-sound effects and sample content — is FlyCat's own work, sold under the Unity Asset Store EULA. It contains no
-third-party code, art, fonts or audio, so no other license applies. Where the art and the sound come from is recorded in
-`Assets/PixelFarming/Art/Environment/PROVENANCE.md` and `Assets/PixelFarming/Audio/PROVENANCE.md`.
+The code, the pixel art, the pixel font and the sample content are FlyCat's own work, sold under the Unity Asset Store
+EULA. Apart from the audio described above, the package contains no third-party code, art, fonts or audio. See
+`Assets/PixelFarming/Licenses/LICENSES.md` for the license summary and `Assets/PixelFarming/Art/Environment/PROVENANCE.md`
+for where the art comes from.
 
 ## Documentation
 

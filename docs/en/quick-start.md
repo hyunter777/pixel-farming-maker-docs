@@ -8,8 +8,8 @@
 2. Check that **Edit ▸ Project Settings ▸ Graphics** uses a URP asset with the **2D Renderer**.
 3. Import the Pixel Farming RPG Maker package. Everything goes into `Assets/PixelFarming/`.
 
-Text uses the kit's built-in pixel font, which covers upper-case **A–Z**, **0–9** and basic punctuation. A
-project that writes in another script needs a font swap, because the built-in font has no other glyphs.
+Text uses the kit's built-in pixel font, which covers upper-case **A–Z**, **0–9** and basic punctuation. For
+another language, add your own font on the Studio's Text page. See [Languages and fonts](text-and-fonts.md).
 
 ## 2. Play the sample farm
 

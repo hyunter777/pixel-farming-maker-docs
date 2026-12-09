@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.1.0
+
+- **Languages and fonts**: a new **Text** page in the Studio takes your own font and a CSV translation, so the game can
+  be shown in Korean, Japanese and other left-to-right languages. See [Languages and fonts](text-and-fonts.md).
+- **Shop unlocks in the Studio**: each stock row has a **Sold** field: always, or after a town goal, a quest or a heart
+  event.
+- **Fast year 1**: a **Pace** card on the Rules page halves building costs and town goal counts with one click.
+- **New look for 25 props and buildings**, among them the coops, barns, chests, machines and the well.
+- **The mine** has wall torches, timber supports, ore in the walls, cart rails, rubble and mushrooms.
+- Small indoor maps show a dark backdrop outside their walls instead of green.
+- **Updates keep your work**: from 1.1.0 on, importing a newer version offers to put back the content, maps, scenes, art
+  and audio you changed.
+- Saves from 1.0.0 load in 1.1.0.
+
+**Updating from 1.0.0.** Back up your project first, because 1.0.0 cannot protect your changes yet.
+
+- Crops, items and other content you **added** stay in your project. After the import a dialog offers to add them back
+  to the Farm Database: choose **Add them**, then check that your shops still sell them.
+- Content you **changed**, such as prices, shop stock and rules, is replaced. To keep it, untick the `Content` folder in
+  the import window. Untick `Maps` and `Scenes` too if you edited those; maps you keep do not get the new mine look.
+
 ## 1.0.0
 
 First release.

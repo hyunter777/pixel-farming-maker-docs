@@ -30,6 +30,20 @@ increasing number. The HUD wraps the display to a twelve-hour clock, so 26:00 is
 A day therefore lasts (1560 − 360) × 0.7 seconds — about fourteen real minutes with the default numbers. Doubling
 **Real Seconds Per Game Minute** doubles the length of the day.
 
+## Pace
+
+*New in 1.1.0.* Two percentages set how fast the long goals come. They change the numbers when the game starts, so the
+Buildings and Town Goals pages keep what you wrote there.
+
+| Field | Default | Meaning |
+| --- | --- | --- |
+| **Building Cost Percent** | 100 | Gold and materials of every building. 50 halves them. |
+| **Goal Count Percent** | 100 | Items every town goal asks for. 50 halves them. |
+
+**Fast year 1** sets both to 50 and **Standard** sets both to 100. Results are rounded up, and the percentages work
+from 10 to 500. Lowering them is safe for existing saves: a goal that is already full finishes the next time the player
+hands in at the board. Raising them asks for more on goals that are still open.
+
 ## Start Items
 
 **Start Items** is a list of an item id and a count. The sample database starts a new farm with the three tools and

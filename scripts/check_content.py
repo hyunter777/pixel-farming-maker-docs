@@ -59,6 +59,7 @@ docs/en/studio-quests.md
 docs/en/studio-recipes.md
 docs/en/studio-sounds.md
 docs/en/studio-world.md
+docs/en/text-and-fonts.md
 docs/en/the-mine.md
 docs/en/villagers-and-dialogue.md
 docs/en/weather-and-calendar.md

@@ -8,7 +8,7 @@ There is no scripting step to add a crop: you describe it in the Studio, press *
 
 ## What ships with the package
 
-- **Farming Studio** (**Tools ▸ Pixel Farming ▸ Farming Studio**): 22 pages in six groups, live validation with a
+- **Farming Studio** (**Tools ▸ Pixel Farming ▸ Farming Studio**): 23 pages in six groups, live validation with a
   **Problems** panel, a **New Crop…** wizard and one-click **▶ Play Test**. See
   [The Farming Studio window](studio.md).
 - **A playable sample world**: a farm with a cottage, a village with shops and boards, a beach, a forest and a mine of

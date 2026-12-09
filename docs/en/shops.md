@@ -93,9 +93,9 @@ Some rows carry a flag and stay off the counter until that goal is done. See [Co
 | Mine Treasures (`mine_treasures`) | Tom's Tools | Gold hoe, watering can, sickle, axe and pickaxe, 6,000g each |
 | Artisan Fair (`artisan_fair`) | Mira's Seeds | Melon, grape and pumpkin seeds, the festival banner (400g) and bunting (300g) |
 
-The flag is the row's **Required Flag** field. The Studio's Stock card does not show it: set it in the Inspector on
-the shop asset (**Def > Entries > Required Flag**), as `goal:` followed by the goal id. The Quests page lists each
-goal's unlocks, so you can check the link there.
+Set it with the **Sold** field of the row on the Studio's Stock card: **Always**, or after a town goal, a quest or a
+heart event. It is stored in the row's **Required Flag**. The Quests page lists each goal's unlocks, so you can check
+the link there.
 
 ## Shop problems the validator reports
 

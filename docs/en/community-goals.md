@@ -78,7 +78,10 @@ the player finishes **2 of the 6 goals**, and the wall is goal 3: `mine_treasure
 copper bar 4, iron bar 2, coal 4 and stone 15, while a year of farming leaves little time at
 the rock face. Bars also eat coal, and coal itself comes out of the mine.
 
-Three Studio fields move that pace:
+The quickest way is the **Pace** card on **Farming Studio > Rules**. **Fast year 1** halves what every building costs
+and what every town goal asks for; **Standard** goes back to the written numbers. See [Game rules](rules.md#pace).
+
+Three more Studio fields move that pace:
 
 | Field | Where | What it changes |
 | --- | --- | --- |

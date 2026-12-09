@@ -85,6 +85,9 @@ barn** (`MinHouseLevel` 1), and the big barn costs 11 000 g plus 400 wood and 18
 first year rarely reaches it. The barn it upgrades is cheap on purpose; the upgrade is the
 step that waits.
 
+The quickest way is the **Pace** card on **Farming Studio > Rules**. **Fast year 1** halves what every building costs
+and what every town goal asks for; **Standard** goes back to the written numbers. See [Game rules](rules.md#pace).
+
 | Field | Where | What it changes |
 | --- | --- | --- |
 | `MinHouseLevel` | **Farming Studio > Animals**, the animal row | 0 lets a basic barn hold the sheep, so the wool line starts a year earlier |

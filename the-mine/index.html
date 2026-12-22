@@ -783,6 +783,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enemies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enemies
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Enemies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weapons
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#health" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Health
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cave-water" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1908,6 +1947,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enemies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enemies
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Enemies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#weapons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weapons
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#health" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Health
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#cave-water" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2053,15 +2131,131 @@ rock in fewer swings. Breaking a rock costs 2 stamina per swing. Ore goes into t
 for bars, and bars become tool upgrades.</p>
 <h2 id="danger-and-darkness">Danger and darkness<a class="headerlink" href="#danger-and-darkness" title="Permanent link">&para;</a></h2>
 <p>The lower floors are dark: when the light drops below a set point the game tints the screen,
-so a lamp or a torch helps. The floors are safe otherwise; there are no monsters.</p>
+so a lamp or a torch helps.</p>
 <p>Stamina is the real limit. A floor of 16 rocks costs 32 stamina, and the ladder hunt can
 take two floors. Carry food, and leave before the clock reaches 2:00.</p>
+<h2 id="enemies">Enemies<a class="headerlink" href="#enemies" title="Permanent link">&para;</a></h2>
+<p><em>New in 1.2.0.</em> Enemies wait on every floor. They come back each day, like the rocks, and none starts next to the place
+where you arrive.</p>
+<table>
+<thead>
+<tr>
+<th>Enemy</th>
+<th>From floor</th>
+<th>Health</th>
+<th>Hurts</th>
+<th>How it fights</th>
+<th>Drops</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cave slime</td>
+<td>1</td>
+<td>20</td>
+<td>6</td>
+<td>Rests, then jumps up to two cells</td>
+<td>Slime gel</td>
+</tr>
+<tr>
+<td>Cave bat</td>
+<td>2</td>
+<td>16</td>
+<td>7</td>
+<td>Flies over rocks in a weaving line</td>
+<td>Bat wing</td>
+</tr>
+<tr>
+<td>Cave spider</td>
+<td>3</td>
+<td>28</td>
+<td>9</td>
+<td>Runs around the rocks to you</td>
+<td>Spider silk</td>
+</tr>
+<tr>
+<td>Rock crab</td>
+<td>5</td>
+<td>56</td>
+<td>12</td>
+<td>Slow, and hard to push back</td>
+<td>Stone, copper ore</td>
+</tr>
+<tr>
+<td>Spore cap</td>
+<td>6</td>
+<td>38</td>
+<td>10</td>
+<td>Keeps its distance and shoots</td>
+<td>Glow spore</td>
+</tr>
+<tr>
+<td>Ember wisp</td>
+<td>8</td>
+<td>46</td>
+<td>13</td>
+<td>Shoots faster</td>
+<td>Ember dust, gold ore</td>
+</tr>
+</tbody>
+</table>
+<p>Floor 1 has three enemies and floor 10 has seven.</p>
+<h3 id="weapons">Weapons<a class="headerlink" href="#weapons" title="Permanent link">&para;</a></h3>
+<p>Select a weapon and press the use button. You strike towards the mouse, or the way you face. Every strike costs 1 stamina.</p>
+<table>
+<thead>
+<tr>
+<th>Weapon</th>
+<th>Damage</th>
+<th>How to get it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden sword</td>
+<td>10</td>
+<td>General shop, 250 gold</td>
+</tr>
+<tr>
+<td>Copper sword</td>
+<td>16</td>
+<td>4 copper bars, 4 slime gel</td>
+</tr>
+<tr>
+<td>Iron sword</td>
+<td>24</td>
+<td>4 iron bars, 4 spider silk</td>
+</tr>
+<tr>
+<td>Gold sword</td>
+<td>34</td>
+<td>4 gold bars, 4 ember dust</td>
+</tr>
+<tr>
+<td>Slingshot</td>
+<td>9</td>
+<td>15 wood, 3 slime gel. Shoots stone from your bag</td>
+</tr>
+<tr>
+<td>Iron bow</td>
+<td>24</td>
+<td>5 hardwood, 2 iron bars, 6 spider silk. Shoots arrows</td>
+</tr>
+</tbody>
+</table>
+<p>The workbench makes them, and you know the recipes from the start. Ten arrows take 3 wood, 3 stone and 1 bat wing. Glow
+spores also go into a growth mix.</p>
+<h3 id="health">Health<a class="headerlink" href="#health" title="Permanent link">&para;</a></h3>
+<p>The health bar shows in the mine and while you are hurt. After a hit nothing can hurt you for a moment. Food gives back
+health as well as stamina, and a night's sleep fills it up.</p>
+<p>Without health you wake at home the next morning and lose 10 % of your gold, never more than 500. You keep your items.</p>
+<p>A game without fighting is one switch away: <strong>Combat Enabled</strong> on the <a href="../rules/#combat">Rules</a> page.</p>
 <h2 id="cave-water">Cave water<a class="headerlink" href="#cave-water" title="Permanent link">&para;</a></h2>
 <p>Floors 2, 5, 8 and 10 have a pool. It counts as cave water, so it fishes the two cave fish:
 the blind cavefish and the cave crayfish. Bring the rod if you want them.</p>
 <h2 id="a-mine-run">A mine run<a class="headerlink" href="#a-mine-run" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Eat a good dish at the door; the buff lasts most of the run.</li>
+<li>Eat a good dish at the door; the buff lasts most of the run. Bring a weapon and some food.</li>
 <li>Take the lift to your deepest floor and break every rock on it.</li>
 <li>Follow the ladder down twice, then take the lift home.</li>
 <li>Put the ore in the furnace before you sleep.</li>

@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#the-fish-forage-and-mine-pages" class="md-skip">
+        <a href="#the-fish-forage-mine-and-enemies-pages" class="md-skip">
           Skip to content
         </a>
       
@@ -1335,6 +1335,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enemies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enemies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#adding-a-fish" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1361,6 +1372,17 @@
     <span class="md-ellipsis">
       
         Adding a mine floor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adding-an-enemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding an enemy
       
     </span>
   </a>
@@ -1897,6 +1919,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#enemies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enemies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#adding-a-fish" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1929,6 +1962,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#adding-an-enemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding an enemy
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1946,8 +1990,8 @@
 
 
 
-<h1 id="the-fish-forage-and-mine-pages">The Fish, Forage and Mine pages<a class="headerlink" href="#the-fish-forage-and-mine-pages" title="Permanent link">&para;</a></h1>
-<p>Three pages in <strong>Farming Studio &gt; OUTDOORS</strong>: <strong>Fish</strong>, <strong>Forage</strong> and <strong>Mine</strong>. They hold
+<h1 id="the-fish-forage-mine-and-enemies-pages">The Fish, Forage, Mine and Enemies pages<a class="headerlink" href="#the-fish-forage-mine-and-enemies-pages" title="Permanent link">&para;</a></h1>
+<p>Four pages in <strong>Farming Studio &gt; OUTDOORS</strong>: <strong>Fish</strong>, <strong>Forage</strong>, <strong>Mine</strong> and <strong>Enemies</strong>. They hold
 what lives in the water, what grows on the ground and what waits under it.</p>
 <h2 id="fish">Fish<a class="headerlink" href="#fish" title="Permanent link">&para;</a></h2>
 <p>A fish def is one species. A cast rolls among the fish whose water list contains the map's
@@ -2064,12 +2108,73 @@ one on the Items page</strong>.</p>
 <td>Ladder percent</td>
 <td>The chance a broken rock reveals the ladder</td>
 </tr>
+<tr>
+<td>Enemy count</td>
+<td>How many enemies wait on the floor each day</td>
+</tr>
+<tr>
+<td>Enemies</td>
+<td>A list of enemy id and weight</td>
+</tr>
 </tbody>
 </table>
 <p>The last rock on a floor always reveals the ladder, so a floor can never trap the player.
 The page prints that rule under the list.</p>
 <p>A floor with no rocks listed is a warning: the floor will be empty and the player has to
 walk back up.</p>
+<p>The enemy card shows how many hits it takes to clear the floor with each weapon, so you can see when a floor is too hard.</p>
+<h2 id="enemies">Enemies<a class="headerlink" href="#enemies" title="Permanent link">&para;</a></h2>
+<p><em>New in 1.2.0.</em> One entry is one kind of enemy. The page shows its pictures, how many hits each weapon needs, what it
+drops and the floors it lives on.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Behaviour</td>
+<td><strong>Walker</strong> goes around rocks to the player. <strong>Hopper</strong> rests, then jumps. <strong>Flyer</strong> crosses rocks. <strong>Shooter</strong> keeps its distance and shoots</td>
+</tr>
+<tr>
+<td>Max health and damage</td>
+<td>How much it takes, and how much health it takes from the player</td>
+</tr>
+<tr>
+<td>Speed and sight cells</td>
+<td>Cells per second, and how near the player must be before it notices</td>
+</tr>
+<tr>
+<td>Attack seconds</td>
+<td>The pause between jumps or shots</td>
+</tr>
+<tr>
+<td>Projectile speed</td>
+<td>How fast a shooter's shot flies</td>
+</tr>
+<tr>
+<td>Radius</td>
+<td>Its size for hits, in cells</td>
+</tr>
+<tr>
+<td>Knockback percent</td>
+<td>How far weapons push it. 0 means not at all</td>
+</tr>
+<tr>
+<td>Drops</td>
+<td>Items, amounts and chances</td>
+</tr>
+<tr>
+<td>Idle, Move, Attack, Shot</td>
+<td>Its pictures</td>
+</tr>
+</tbody>
+</table>
+<p>Weapons are items: set the <strong>Kind</strong> of an item to <strong>Weapon</strong> on the <a href="../items/">Items</a> page and fill in the weapon card.
+A ranged weapon with an ammo item uses one per shot; without one it never runs out.</p>
+<p>If combat is off, the page says so and offers <strong>Turn combat on</strong>.</p>
 <h2 id="adding-a-fish">Adding a fish<a class="headerlink" href="#adding-a-fish" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Add the item that goes in the bag, on <strong>Items</strong>.</li>
@@ -2095,6 +2200,15 @@ walk back up.</p>
 <li>Add the rocks with weights that sum to something sensible.</li>
 <li>Set the ladder percent, or zero for the bottom floor.</li>
 <li>Press <strong>Build and Report</strong>.</li>
+</ol>
+<h2 id="adding-an-enemy">Adding an enemy<a class="headerlink" href="#adding-an-enemy" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Press <strong>+ New</strong> on the Enemies page.</li>
+<li>Pick a behaviour and set health, damage and speed.</li>
+<li>Add its pictures: two for standing, four for moving, one for attacking. It faces right; the game mirrors it.</li>
+<li>Add its drops.</li>
+<li>On the <strong>Mine</strong> page, add its id to the <strong>Enemies</strong> list of a floor and give it a weight.</li>
+<li>Press <strong>▶ Play Test</strong> and visit the floor.</li>
 </ol>
 <p>See <a href="../fishing/">Fishing</a> and <a href="../the-mine/">The mine</a> for the player side.</p>
 

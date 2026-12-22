@@ -32,10 +32,10 @@ scenes you make with the kit may be used in the games you make.
 
 ## Art and sound
 
-The pixel art, the ambience loops and 19 of the 69 sound effects were made for this kit and are covered by the product
+The pixel art, the ambience loops and 19 of the 76 sound effects were made for this kit and are covered by the product
 license above.
 
-The music and the other 50 sound effects are third-party audio released into the public domain. You can use them in
+The music and the other 57 sound effects are third-party audio released into the public domain. You can use them in
 commercial games, and no credit is required. The sources are listed in `Assets/PixelFarming/Third-Party Notices.txt`, and
 `Assets/PixelFarming/Audio/PROVENANCE.md` lists them file by file.
 

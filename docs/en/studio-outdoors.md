@@ -1,6 +1,6 @@
-# The Fish, Forage and Mine pages
+# The Fish, Forage, Mine and Enemies pages
 
-Three pages in **Farming Studio > OUTDOORS**: **Fish**, **Forage** and **Mine**. They hold
+Four pages in **Farming Studio > OUTDOORS**: **Fish**, **Forage**, **Mine** and **Enemies**. They hold
 what lives in the water, what grows on the ground and what waits under it.
 
 ## Fish
@@ -54,12 +54,38 @@ A mine floor def is one level of the mine.
 | Rock count | How many rocks appear |
 | Rocks | A list of rock id and weight |
 | Ladder percent | The chance a broken rock reveals the ladder |
+| Enemy count | How many enemies wait on the floor each day |
+| Enemies | A list of enemy id and weight |
 
 The last rock on a floor always reveals the ladder, so a floor can never trap the player.
 The page prints that rule under the list.
 
 A floor with no rocks listed is a warning: the floor will be empty and the player has to
 walk back up.
+
+The enemy card shows how many hits it takes to clear the floor with each weapon, so you can see when a floor is too hard.
+
+## Enemies
+
+*New in 1.2.0.* One entry is one kind of enemy. The page shows its pictures, how many hits each weapon needs, what it
+drops and the floors it lives on.
+
+| Field | What it does |
+| --- | --- |
+| Behaviour | **Walker** goes around rocks to the player. **Hopper** rests, then jumps. **Flyer** crosses rocks. **Shooter** keeps its distance and shoots |
+| Max health and damage | How much it takes, and how much health it takes from the player |
+| Speed and sight cells | Cells per second, and how near the player must be before it notices |
+| Attack seconds | The pause between jumps or shots |
+| Projectile speed | How fast a shooter's shot flies |
+| Radius | Its size for hits, in cells |
+| Knockback percent | How far weapons push it. 0 means not at all |
+| Drops | Items, amounts and chances |
+| Idle, Move, Attack, Shot | Its pictures |
+
+Weapons are items: set the **Kind** of an item to **Weapon** on the [Items](items.md) page and fill in the weapon card.
+A ranged weapon with an ammo item uses one per shot; without one it never runs out.
+
+If combat is off, the page says so and offers **Turn combat on**.
 
 ## Adding a fish
 
@@ -86,5 +112,14 @@ walk back up.
 4. Add the rocks with weights that sum to something sensible.
 5. Set the ladder percent, or zero for the bottom floor.
 6. Press **Build and Report**.
+
+## Adding an enemy
+
+1. Press **+ New** on the Enemies page.
+2. Pick a behaviour and set health, damage and speed.
+3. Add its pictures: two for standing, four for moving, one for attacking. It faces right; the game mirrors it.
+4. Add its drops.
+5. On the **Mine** page, add its id to the **Enemies** list of a floor and give it a weight.
+6. Press **▶ Play Test** and visit the floor.
 
 See [Fishing](fishing.md) and [The mine](the-mine.md) for the player side.

@@ -66,6 +66,8 @@ screen.
 Text speed also decides how fast a dialogue page finishes, and pressing the confirm button
 always skips the rest of the line.
 
+**Touch controls** has three settings: Auto, On and Off. See [Controls](controls.md#touch-screens).
+
 ## Where settings are stored
 
 Settings are saved as JSON in the player's preferences, under `PixelFarming.Settings`. A

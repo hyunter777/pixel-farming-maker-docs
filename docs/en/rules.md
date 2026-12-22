@@ -44,6 +44,20 @@ Buildings and Town Goals pages keep what you wrote there.
 from 10 to 500. Lowering them is safe for existing saves: a goal that is already full finishes the next time the player
 hands in at the board. Raising them asks for more on goals that are still open.
 
+## Combat
+
+*New in 1.2.0.* The sample database has combat on. A database made with an earlier version keeps it off until you switch
+it on.
+
+| Field | Default | Meaning |
+| --- | --- | --- |
+| **Combat Enabled** | off | Enemies on the mine floors, weapons and the health bar. |
+| **Max Health** | 100 | The full health bar. |
+| **Hurt Safe Seconds** | 0.8 | How long nothing can hurt the farmer after a hit. |
+| **Enemy Safe Cells** | 4 | No enemy starts closer than this to the place where the farmer arrives. |
+| **Knockout Gold Percent** | 10 | Gold lost when health runs out. |
+| **Knockout Gold Max** | 500 | The most gold a knockout can take. |
+
 ## Start Items
 
 **Start Items** is a list of an item id and a count. The sample database starts a new farm with the three tools and

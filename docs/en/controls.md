@@ -28,6 +28,29 @@ or another window, **Escape** closes that window first.
 Every gameplay action in the table can be rebound in **Settings > CONTROLS**, on the keyboard and on the pad.
 See [Settings](settings.md).
 
+## Touch screens
+
+*New in 1.2.0.* On a phone, a tablet or a touch laptop the controls appear with the first touch.
+
+| Control | What it does |
+| --- | --- |
+| Stick, bottom left | Walk |
+| Large button, bottom right | Use the selected item. It shows that item |
+| Hand button | Interact |
+| Buttons at the top left | Bag, pause menu, and a list with crafting, quests, villagers, calendar and item info |
+| Tap a tile next to the farmer | Use the selected item there |
+| Tap a hotbar slot | Select it |
+| Arrow button, top left | Close the open window |
+
+Windows work by tapping. Drag a list to scroll it, and tap a key hint such as **R SORT** to do what it says. Names are
+typed with the system keyboard.
+
+**Settings > GAME > TOUCH CONTROLS** has three choices: **AUTO** shows the controls after a touch and hides them again when
+you use a keyboard, mouse or gamepad; **ON** always shows them, which is handy for trying them with the mouse in the
+Editor; **OFF** never does.
+
+The game is made for landscape: set **Default Orientation** to a landscape one in **Player Settings** before you build.
+
 ## Editor-only keys
 
 Three keys work only inside the Unity Editor, never in a build:

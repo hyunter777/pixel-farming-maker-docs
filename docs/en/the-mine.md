@@ -49,10 +49,51 @@ for bars, and bars become tool upgrades.
 ## Danger and darkness
 
 The lower floors are dark: when the light drops below a set point the game tints the screen,
-so a lamp or a torch helps. The floors are safe otherwise; there are no monsters.
+so a lamp or a torch helps.
 
 Stamina is the real limit. A floor of 16 rocks costs 32 stamina, and the ladder hunt can
 take two floors. Carry food, and leave before the clock reaches 2:00.
+
+## Enemies
+
+*New in 1.2.0.* Enemies wait on every floor. They come back each day, like the rocks, and none starts next to the place
+where you arrive.
+
+| Enemy | From floor | Health | Hurts | How it fights | Drops |
+| --- | --- | --- | --- | --- | --- |
+| Cave slime | 1 | 20 | 6 | Rests, then jumps up to two cells | Slime gel |
+| Cave bat | 2 | 16 | 7 | Flies over rocks in a weaving line | Bat wing |
+| Cave spider | 3 | 28 | 9 | Runs around the rocks to you | Spider silk |
+| Rock crab | 5 | 56 | 12 | Slow, and hard to push back | Stone, copper ore |
+| Spore cap | 6 | 38 | 10 | Keeps its distance and shoots | Glow spore |
+| Ember wisp | 8 | 46 | 13 | Shoots faster | Ember dust, gold ore |
+
+Floor 1 has three enemies and floor 10 has seven.
+
+### Weapons
+
+Select a weapon and press the use button. You strike towards the mouse, or the way you face. Every strike costs 1 stamina.
+
+| Weapon | Damage | How to get it |
+| --- | --- | --- |
+| Wooden sword | 10 | General shop, 250 gold |
+| Copper sword | 16 | 4 copper bars, 4 slime gel |
+| Iron sword | 24 | 4 iron bars, 4 spider silk |
+| Gold sword | 34 | 4 gold bars, 4 ember dust |
+| Slingshot | 9 | 15 wood, 3 slime gel. Shoots stone from your bag |
+| Iron bow | 24 | 5 hardwood, 2 iron bars, 6 spider silk. Shoots arrows |
+
+The workbench makes them, and you know the recipes from the start. Ten arrows take 3 wood, 3 stone and 1 bat wing. Glow
+spores also go into a growth mix.
+
+### Health
+
+The health bar shows in the mine and while you are hurt. After a hit nothing can hurt you for a moment. Food gives back
+health as well as stamina, and a night's sleep fills it up.
+
+Without health you wake at home the next morning and lose 10 % of your gold, never more than 500. You keep your items.
+
+A game without fighting is one switch away: **Combat Enabled** on the [Rules](rules.md#combat) page.
 
 ## Cave water
 
@@ -61,7 +102,7 @@ the blind cavefish and the cave crayfish. Bring the rod if you want them.
 
 ## A mine run
 
-1. Eat a good dish at the door; the buff lasts most of the run.
+1. Eat a good dish at the door; the buff lasts most of the run. Bring a weapon and some food.
 2. Take the lift to your deepest floor and break every rock on it.
 3. Follow the ladder down twice, then take the lift home.
 4. Put the ore in the furnace before you sleep.

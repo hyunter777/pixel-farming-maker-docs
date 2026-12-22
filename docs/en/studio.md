@@ -31,10 +31,10 @@ The sidebar groups the pages by what they describe and shows how many entries ea
 - **VILLAGE**: **NPCs**, **Dialogue**, **Heart Events**, **Quests**, **Town Goals**, **Festivals**.
 - **WORLD**: **Maps**, **Trees**, **Debris**, **Objects**.
 - **RANCH**: **Animals**, **Buildings**.
-- **OUTDOORS**: **Fish**, **Forage**, **Mine**.
+- **OUTDOORS**: **Fish**, **Forage**, **Mine**, **Enemies**.
 - **SYSTEM**: **Rules**, **Sounds**, **Text**.
 
-That is 23 pages in six groups. Clicking a page switches the list and the detail pane. The **Rules** and **Sounds**
+That is 24 pages in six groups. Clicking a page switches the list and the detail pane. The **Rules** and **Sounds**
 pages have no list: their settings are the page.
 
 ## The list

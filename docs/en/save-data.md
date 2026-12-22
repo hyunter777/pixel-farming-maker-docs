@@ -44,7 +44,7 @@ The document has a format marker and a version, then the world:
 ```json
 {
   "format": "PixelFarmingSave",
-  "version": 9,
+  "version": 10,
   "meta": { "farmName": "MY FARM", "day": 4, "year": 1, "season": "Spring", "dayOfSeason": 4,
             "gold": 118, "playSeconds": 615, "savedAt": "2026-01-01T09:15:00Z" },
   "farmName": "MY FARM",
@@ -53,7 +53,7 @@ The document has a format marker and a version, then the world:
   "minute": 615,
   "gold": 118,
   "totalGoldEarned": 180,
-  "player": { "x": "13.5", "y": "5.5", "facing": "Down", "stamina": 74 },
+  "player": { "x": "13.5", "y": "5.5", "facing": "Down", "stamina": 74, "health": 100 },
   "inventory": { "selected": 3, "slots": [ { "item": "hoe", "count": 1 } ] },
   "soil": [
     { "x": 12, "y": 5, "tilled": true, "watered": false,
@@ -67,7 +67,7 @@ The document has a format marker and a version, then the world:
 | Field | Meaning |
 | --- | --- |
 | `format` | Always `PixelFarmingSave`. Any other value is refused as the wrong format. |
-| `version` | The document version. The current one is 9. |
+| `version` | The document version. The current one is 10. |
 | `meta` | The header the slot list reads without parsing the whole file: farm name, day, year, season, day of the season, gold, play seconds and the UTC save time. |
 | `farmName`, `playSeconds` | The farm name and the whole seconds of play; both survive a load. |
 | `day`, `minute` | The day number and the minute of the day. A day starts at 360. |

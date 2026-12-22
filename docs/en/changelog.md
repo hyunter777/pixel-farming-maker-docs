@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.2.0
+
+- **Mine combat**: six enemies live on the mine floors, among them a spider, a jumping slime and a crab with a shell.
+  Four swords, a slingshot and a bow, seven new recipes and health next to stamina. A farmer without health wakes at
+  home and loses a little gold. See [The mine](the-mine.md#enemies).
+- **Combat is a switch**: turn it off on the Rules page and the mine is as safe as before.
+- **Enemies page in the Studio**: strength, behaviour, drops and pictures of every enemy, the enemies of each mine floor
+  and how many hits a floor takes. No code needed. See
+  [The Fish, Forage, Mine and Enemies pages](studio-outdoors.md#enemies).
+- **Touch controls**: a stick and buttons on the screen, and every window works by tapping. They appear with the first
+  touch. See [Controls](controls.md#touch-screens).
+- **Unity 6000.7**: the kit compiles there again.
+- Saves from 1.0.0 and 1.1.0 load in 1.2.0.
+
+**Updating from 1.1.0.** Back up your project first. If you changed the Farm Database, the import asks whether to put
+your version back.
+
+- **Keep mine** keeps your database, with combat off. A second dialog offers to add the new weapons, recipes and enemies:
+  choose **Add them**. To play with them, press **Turn combat on** on the Enemies page, add the wooden sword to a shop and press **Fill empty rows** on the Sounds page.
+- **Use the new files** takes the new database, with combat on.
+
 ## 1.1.0
 
 - **Languages and fonts**: a new **Text** page in the Studio takes your own font and a CSV translation, so the game can

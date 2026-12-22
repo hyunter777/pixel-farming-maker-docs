@@ -23,7 +23,7 @@ Inside **Def**:
 | --- | --- |
 | **Id** | The content id, lowercase snake_case. Saves store it, so renaming breaks old saves unless the same seed or produce id is rebuilt. |
 | **Display Name** | The name the HUD, the dialogue and the shop show. |
-| **Kind** | **Seed**, **Produce** or **Tool**. |
+| **Kind** | **Seed**, **Produce**, **Tool** and more. **Weapon** (1.2.0) opens the weapon card with damage, range, cooldown, stamina and ammo. |
 | **Sell Price** | Gold the shipping bin pays per unit. 0 means the item cannot be shipped. |
 | **Buy Price** | Gold a shop charges per unit when its stock row leaves the price at 0. 0 means the shop must set a price. |
 | **Max Stack** | Units per inventory slot. At least 1. |

@@ -8,15 +8,15 @@ There is no scripting step to add a crop: you describe it in the Studio, press *
 
 ## What ships with the package
 
-- **Farming Studio** (**Tools ▸ Pixel Farming ▸ Farming Studio**): 23 pages in six groups, live validation with a
+- **Farming Studio** (**Tools ▸ Pixel Farming ▸ Farming Studio**): 24 pages in six groups, live validation with a
   **Problems** panel, a **New Crop…** wizard and one-click **▶ Play Test**. See
   [The Farming Studio window](studio.md).
 - **A playable sample world**: a farm with a cottage, a village with shops and boards, a beach, a forest and a mine of
   ten floors, joined by portals. See [Maps and portals](maps-and-portals.md) and [Farm life](farm-life.md).
 - **30 crops and 6 fertilisers** across all four seasons of a 28-day year, with quality, regrowing and fruit trees.
   See [Crops](crops.md) and [Farming in depth](farming-depth.md).
-- **199 items, 42 objects and 7 machines**: a furnace, a juicer, a preserves jar, a press, an oil press, a loom and a
-  seed maker, plus a kitchen and 44 recipes. See
+- **211 items, 42 objects and 7 machines**: a furnace, a juicer, a preserves jar, a press, an oil press, a loom and a
+  seed maker, plus a kitchen and 51 recipes. See
   [Items](items.md), [Crafting and machines](crafting-and-machines.md) and [Cooking](cooking.md).
 - **7 animals and 8 buildings**, with affection, produce and upgrades. See
   [Animals and buildings](animals-and-buildings.md).
@@ -46,7 +46,7 @@ There is no scripting step to add a crop: you describe it in the Studio, press *
 
 ## Tested environment
 
-- Unity **6000.0 LTS** (Unity 6.0; tested on 6000.0.47f1).
+- Unity **6000.0 LTS** (Unity 6.0; tested on 6000.0.47f1). 1.2.0 also compiles on 6000.7.
 - A fresh **Universal 2D** project imports the package with no compile errors and needs no package the template does not
   already have:
   - **Universal Render Pipeline** 17.0.4 with the **2D Renderer**;
@@ -57,7 +57,7 @@ There is no scripting step to add a crop: you describe it in the Studio, press *
   physics settings.
 - The kit draws its own panels and its own 5 × 7 pixel text, so **uGUI** and **TextMeshPro** are not required. You can
   still use them in the rest of your game.
-- A keyboard and mouse or a gamepad. Every action in the sample farm is bound on all three.
+- A keyboard and mouse, a gamepad or a touch screen. Every action in the sample farm works on a keyboard and by touch.
 
 The kit has no other package or asset dependency: the scene, the art and the sounds are all in the package. A short
 README at `Assets/PixelFarming/Documentation/README.md` repeats these links.

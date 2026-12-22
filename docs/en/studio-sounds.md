@@ -30,7 +30,7 @@ The rows are grouped by what they are for:
 | Farmer | Steps, picking up, eating, hurt |
 | Menus | Menu moves, confirm, cancel, the bag |
 | Economy | Buying, selling, gold |
-| Water and mine | Fishing bites, the catch, rocks, the ladder |
+| Water and mine | Fishing bites, the catch, rocks, the ladder, weapons and enemies |
 | Ambience and music | The background loop and the day music |
 
 A row with no clip is silent, which is legal: not every project wants a footstep.
